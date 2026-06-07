@@ -2,7 +2,7 @@
 id: PDEV-TBD
 status: Draft
 created: 2026-06-06
-last_updated: 2026-06-06
+last_updated: 2026-06-07
 owners: ["engineering"]
 summary: "Adopt mesh-atlas markdown standards and mandate constitution agreement for all agents."
 ---
@@ -28,7 +28,9 @@ The elephant repository has no formalized markdown documentation standards. Agen
 
 - **Repos affected:** `elephant` only
 - **Components affected:**
-  - `doc/constitution.md` — add a mandate section requiring agents to acknowledge the constitution
+  - `doc/constitution.md` — **Refactor existing rules into a numbered list (Rule #1 onwards) for precision, AND** add:
+    - A mandate section requiring agents to acknowledge the constitution.
+    - A rule stating that all files in `scratch/**` are owned by AI agents and can be used as work preparation areas.
   - `doc/guides/` — new guide: `markdown-style-guide.md` with all formatting standards
   - `.opencode/agent/` — update agent prompts to include constitution acknowledgment language
   - `AGENTS.md` — reference the constitution agreement requirement
@@ -37,9 +39,10 @@ The elephant repository has no formalized markdown documentation standards. Agen
 
 ## Acceptance Criteria
 
-1. **Constitution acknowledgment required:**
-   - `doc/constitution.md` includes a new rule (Rule #9 or appended) stating that every agent must acknowledge the constitution before performing any work.
-   - The acknowledgment language is: *"I will follow the constitution, so help you 'bot."*
+1. **Constitution refactor and mandate completion:**
+   - `doc/constitution.md` is converted from a bulleted list to a numbered list (Rule #1 through Rule #12).
+   - `doc/constitution.md` includes a new **Rule #13**: *Every agent must acknowledge this constitution upon startup using the canonical phrase: "I will follow the constitution, so help you 'bot."*
+   - `doc/constitution.md` includes a new **Rule #14**: *Files within `scratch/**` are owned by AI agents and may be used for preparing, storing, and organizing work content.*
    - All agent prompts under `.opencode/agent/` include instructions requiring this acknowledgment.
 
 2. **Markdown style guide exists and is comprehensive:**
