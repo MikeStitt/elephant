@@ -1,0 +1,23 @@
+[project]
+name = "saddles-plotter"
+version = "0.1.0"
+description = "A tool to plot parameterized saddle surfaces."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "matplotlib",
+]
+
+[project.scripts]
+saddles-plotter = "saddles_plotter.__main__:main"
+
+[tool.uv]
+dev-dependencies = [
+    "pytest",
+    "pytest-cov",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

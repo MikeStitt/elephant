@@ -1,0 +1,20 @@
+change_id: PDEV-001
+title: "Create parameterized saddles plotter module"
+phases:
+  clarify_scope: { started: "2026-06-06T12:00:00Z", completed: "2026-06-06T12:05:00Z" }
+  specification: { started: null, completed: null }
+  test_planning: { started: null, completed: null }
+  delivery_planning: { started: null, completed: null }
+  delivery: { started: null, completed: null }
+  system_spec_update: { started: null, completed: null }
+  review_fix: { started: null, completed: null }
+  quality_gates: { started: null, completed: null }
+  dod_check: { started: null, completed: null }
+  pr_creation: { started: null, completed: null, url: null }
+decisions: []
+open_questions: []
+blockers: []
+notes:
+  - text: "User confirmed parameterized saddle definition and output filename argument."
+    type: "info"
+    date: "2026-06-06"
