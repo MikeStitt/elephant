@@ -16,3 +16,7 @@ This project is powered by the **Agentic Delivery OS (ADOS)** and utilizes a spe
 | **Editor** | Refines technical writing, formatting, and documentation consistency. |
 
 *Note: Every agent operates within the structured workflow defined in the ADOS methodology.*
+
+- **Markdown Standards**: All agents should adhere to the [Markdown Style Guide](doc/guides/markdown-style-guide.md) for all documentation tasks.
+
+- **Markdown Standards**: All agents should adhere to the [Markdown Style Guide](doc/guides/markdown-style-guide.md) for all documentation tasks.

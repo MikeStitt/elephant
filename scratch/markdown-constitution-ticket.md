@@ -29,8 +29,8 @@ The elephant repository has no formalized markdown documentation standards. Agen
 - **Repos affected:** `elephant` only
 - **Components affected:**
   - `doc/constitution.md` — **Refactor existing rules into a numbered list (Rule #1 onwards) for precision, AND** add:
-    - A mandate section requiring agents to acknowledge the constitution.
     - A rule stating that all files in `scratch/**` are owned by AI agents and can be used as work preparation areas.
+    - A mandate section requiring agents to acknowledge the constitution.
   - `doc/guides/` — new guide: `markdown-style-guide.md` with all formatting standards
   - `.opencode/agent/` — update agent prompts to include constitution acknowledgment language
   - `AGENTS.md` — reference the constitution agreement requirement
@@ -41,8 +41,8 @@ The elephant repository has no formalized markdown documentation standards. Agen
 
 1. **Constitution refactor and mandate completion:**
    - `doc/constitution.md` is converted from a bulleted list to a numbered list (Rule #1 through Rule #12).
-   - `doc/constitution.md` includes a new **Rule #13**: *Every agent must acknowledge this constitution upon startup using the canonical phrase: "I will follow the constitution, so help you 'bot."*
-   - `doc/constitution.md` includes a new **Rule #14**: *Files within `scratch/**` are owned by AI agents and may be used for preparing, storing, and organizing work content.*
+   - `doc/constitution.md` includes a new **Rule #13**: *Files within `scratch/**` are owned by AI agents and may be used for preparing, storing, and organizing work content.*
+   - `doc/constitution.md` includes a new **Rule #14**: *Every agent must acknowledge this constitution upon startup using the canonical phrase: "I will follow the constitution, so help you 'bot."*
    - All agent prompts under `.opencode/agent/` include instructions requiring this acknowledgment.
 
 2. **Markdown style guide exists and is comprehensive:**
